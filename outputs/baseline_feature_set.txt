@@ -1,0 +1,23 @@
+Final Baseline Feature Set
+===================================
+
+Selected Features:
+
+✓ Sex
+✓ Age
+✓ FarePerPerson
+✓ Fare
+✓ Pclass
+✓ FamilySize
+✓ HasCabin
+✓ Embarked
+
+Removed Features:
+
+✗ PassengerId
+✗ Name
+✗ Ticket
+✗ Cabin
+
+Reason:
+Identifier columns and high-cardinality features were removed because they do not provide meaningful predictive information and may introduce noise.
